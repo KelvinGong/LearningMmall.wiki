@@ -18,7 +18,7 @@ fail
 
 success
 
-   {
+    {
        "status": 0,
        "data": {
        "id": 12,
@@ -28,4 +28,4 @@ success
         "role": 0,
         "createTime": 1479048325000,
         "updateTime": 1479048325000
-   }
+    }
